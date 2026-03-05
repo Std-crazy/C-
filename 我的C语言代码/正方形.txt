@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main()
+{
+	int a=3,b=7;
+	float x=8.5,y=71.82;
+	char c1='A',c2='a';
+	scanf("a=%d,b=%d",&a,&b);
+	scanf("%f%c",&x,&y);
+	scanf("%c%c",&c1,&c2);
+	return 0;
+}

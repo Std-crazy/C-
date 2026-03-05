@@ -1,0 +1,19 @@
+﻿  1234.cpp
+E:\CC++\Visual Stdio\1234\1234.cpp(31,46): error C2143: 语法错误: 缺少“)”(在“常数”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(31,46): error C2143: 语法错误: 缺少“;”(在“常数”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(31,46): error C2059: 语法错误:“常数”
+E:\CC++\Visual Stdio\1234\1234.cpp(31,47): error C2059: 语法错误:“)”
+E:\CC++\Visual Stdio\1234\1234.cpp(31,49): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(31,49): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+E:\CC++\Visual Stdio\1234\1234.cpp(51,43): error C2143: 语法错误: 缺少“)”(在“常数”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(51,43): error C2143: 语法错误: 缺少“;”(在“常数”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(51,43): error C2059: 语法错误:“常数”
+E:\CC++\Visual Stdio\1234\1234.cpp(51,44): error C2059: 语法错误:“)”
+E:\CC++\Visual Stdio\1234\1234.cpp(51,46): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(51,46): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+E:\CC++\Visual Stdio\1234\1234.cpp(58,35): error C2143: 语法错误: 缺少“)”(在“常数”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(58,35): error C2143: 语法错误: 缺少“;”(在“常数”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(58,35): error C2059: 语法错误:“常数”
+E:\CC++\Visual Stdio\1234\1234.cpp(58,36): error C2059: 语法错误:“)”
+E:\CC++\Visual Stdio\1234\1234.cpp(58,38): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+E:\CC++\Visual Stdio\1234\1234.cpp(58,38): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)

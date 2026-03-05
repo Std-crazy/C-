@@ -1,0 +1,7 @@
+#include<stdio.h>
+void main()
+{
+int i=3, j=2;
+	char *a="£Ä£Ã£Â£Á";
+	printf("%c%c\n",a[i],a[j]);
+ }

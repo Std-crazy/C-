@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CC\u002B\u002B\\Visual Stdio\\xm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60E2C696-C30E-4929-A4BD-0EB833E3414B}|xm.vcxproj|E:\\CC\u002B\u002B\\Visual Stdio\\xm\\xm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60E2C696-C30E-4929-A4BD-0EB833E3414B}|xm.vcxproj|solutionrelative:xm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "xm.cpp",
+              "DocumentMoniker": "E:\\CC\u002B\u002B\\Visual Stdio\\xm\\xm.cpp",
+              "RelativeDocumentMoniker": "xm.cpp",
+              "ToolTip": "E:\\CC\u002B\u002B\\Visual Stdio\\xm\\xm.cpp",
+              "RelativeToolTip": "xm.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-28T16:55:38.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
